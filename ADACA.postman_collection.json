@@ -1,0 +1,181 @@
+{
+	"info": {
+		"_postman_id": "e73596b9-c7f1-456e-88f5-1c04afcd6cf0",
+		"name": "ADACA",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "13315911"
+	},
+	"item": [
+		{
+			"name": "Create Session",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\" : \"test\",\n    \"priority\": 1,\n    \"startTime\" : \"2025-10-16 07:00:00\",\n    \"endTime\" : \"2025-10-16 07:30:00\",\n    \"speaker\" :  \"Roger\",\n    \"vip\" : 1\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/create-session",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"create-session"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Sesssions By VIP",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\" : \"Test\",\n    \"priority\": 1,\n    \"startTime\" : \"2025-10-16 06:00:00\",\n    \"speaker\" : {\n        \"name\" : \"Roger\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/fetch-sessions?sortby=vip&timefrom=2025-10-16 04:00:00&timeto=2025-10-16 18:00:00",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"fetch-sessions"
+					],
+					"query": [
+						{
+							"key": "sortby",
+							"value": "vip"
+						},
+						{
+							"key": "timefrom",
+							"value": "2025-10-16 04:00:00"
+						},
+						{
+							"key": "timeto",
+							"value": "2025-10-16 18:00:00"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Sesssions By PRIORITY",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\" : \"Test\",\n    \"priority\": 1,\n    \"startTime\" : \"2025-10-16 06:00:00\",\n    \"speaker\" : {\n        \"name\" : \"Roger\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/fetch-sessions?sortby=priority&timefrom=2025-10-16 04:00:00&timeto=2025-10-16 18:00:00",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"fetch-sessions"
+					],
+					"query": [
+						{
+							"key": "sortby",
+							"value": "priority"
+						},
+						{
+							"key": "timefrom",
+							"value": "2025-10-16 04:00:00"
+						},
+						{
+							"key": "timeto",
+							"value": "2025-10-16 18:00:00"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Sesssions By Time",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\" : \"Test\",\n    \"priority\": 1,\n    \"startTime\" : \"2025-10-16 06:00:00\",\n    \"speaker\" : {\n        \"name\" : \"Roger\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/fetch-sessions?sortby=starttime&timefrom=2025-10-16 04:00:00&timeto=2025-10-16 18:00:00",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"fetch-sessions"
+					],
+					"query": [
+						{
+							"key": "sortby",
+							"value": "starttime"
+						},
+						{
+							"key": "timefrom",
+							"value": "2025-10-16 04:00:00"
+						},
+						{
+							"key": "timeto",
+							"value": "2025-10-16 18:00:00"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
